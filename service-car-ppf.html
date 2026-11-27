@@ -1,65 +1,446 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Car PPF | Glossify</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car PPF Installation | Glossify</title>
+
 <style>
-body {
+* {
   margin: 0;
-  background: #090b0e;
-  color: white;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: #fff;
   font-family: Arial, sans-serif;
+  line-height: 1.6;
 }
-main {
-  max-width: 900px;
-  margin: 60px auto;
-  padding: 25px;
+
+:root {
+  --red: #e50914;
+  --dark: #080808;
+  --card: #151515;
 }
-h1 { color: #ef252b; }
-.card {
-  background: #17191e;
-  padding: 30px;
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.hero {
+  padding: 75px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: var(--red);
+}
+
+.hero p {
+  color: #bbb;
+  margin-bottom: 25px;
+}
+
+.hero img {
+  width: 100%;
   border-radius: 14px;
+  border: 1px solid #333;
 }
-li { margin: 12px 0; }
+
 .btn {
   display: inline-block;
-  background: #e52b32;
+  background: var(--red);
   color: white;
-  padding: 14px 22px;
   text-decoration: none;
+  padding: 13px 25px;
   border-radius: 5px;
-  margin-top: 20px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #b9000a;
+}
+
+section {
+  padding: 65px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.section-title span {
+  color: var(--red);
+}
+
+.subtitle {
+  color: #aaa;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 35px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #292929;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.card h3 {
+  color: var(--red);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #bbb;
+}
+
+.process {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.step {
+  background: #151515;
+  padding: 22px;
+  border-radius: 10px;
+  border-bottom: 3px solid var(--red);
+}
+
+.step strong {
+  color: var(--red);
+  font-size: 25px;
+}
+
+.step h3 {
+  margin: 10px 0;
+}
+
+.step p {
+  color: #aaa;
+}
+
+.comparison {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+.comparison th,
+.comparison td {
+  padding: 15px;
+  border: 1px solid #333;
+  text-align: left;
+}
+
+.comparison th {
+  background: #191919;
+  color: var(--red);
+}
+
+.comparison td {
+  color: #ccc;
+}
+
+.faq {
+  background: #151515;
+  padding: 20px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+}
+
+.faq h3 {
+  color: var(--red);
+  margin-bottom: 8px;
+}
+
+.faq p {
+  color: #bbb;
+}
+
+.cta {
+  text-align: center;
+  background: linear-gradient(120deg, #190000, #111);
+  border: 1px solid #451010;
+  border-radius: 14px;
+  padding: 50px 20px;
+}
+
+.cta h2 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.cta p {
+  color: #bbb;
+  margin-bottom: 25px;
+}
+
+@media(max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 45px 0;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .process {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+
+  .comparison th,
+  .comparison td {
+    padding: 9px;
+    font-size: 13px;
+  }
+}
+
+@media(max-width: 450px) {
+  .process {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
+
 <body>
-<main>
-<div class="card">
-<h1>Car Paint Protection Film</h1>
-<p>Protect your car's original paint with premium
-transparent Paint Protection Film.</p>
 
-<h2>Available Packages</h2>
-<ul>
-<li>Full Body PPF</li>
-<li>Front Bumper PPF</li>
-<li>Bonnet PPF</li>
-<li>Partial Body PPF</li>
-<li>Headlight PPF</li>
-</ul>
+<!-- HERO -->
+<div class="container">
+  <div class="hero">
+    <div>
+      <p style="color:#e50914;font-weight:bold;">
+        GLOSSIFY CAR DETAILING INFINITY
+      </p>
 
-<h2>Warranty</h2>
-<p>Warranty available as per selected PPF
-product and package. Ask our team for details.</p>
+      <h1>Protect Your Car With
+        <span>Premium PPF</span>
+      </h1>
 
-<a class="btn"
-href="https://wa.me/918448240495?text=Hi%20Glossify,%20I%20want%20a%20Car%20PPF%20quote">
-Get a Quote
-</a>
+      <p>
+        Give your car an invisible shield with premium
+        Paint Protection Film. Protect your vehicle's
+        original paint from everyday road damage while
+        maintaining its stunning finish.
+      </p>
+
+      <a href="#booking" class="btn">Book PPF Consultation</a>
+    </div>
+
+    <div>
+      <img
+        src="./glossify-ppf-installation.png"
+        alt="Glossify technicians installing paint protection film on a car">
+    </div>
+  </div>
 </div>
-</main>
+
+<!-- ABOUT PPF -->
+<section>
+  <div class="container">
+    <h2 class="section-title">What Is <span>Car PPF?</span></h2>
+
+    <p class="subtitle">
+      Paint Protection Film is a transparent protective layer
+      applied to your car's painted surfaces to help protect
+      against minor scratches, stone chips and road debris.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Invisible Protection</h3>
+        <p>Transparent film helps preserve your vehicle's original paint appearance.</p>
+      </div>
+
+      <div class="card">
+        <h3>Scratch Resistance</h3>
+        <p>Helps protect painted surfaces from everyday minor scratches and abrasions.</p>
+      </div>
+
+      <div class="card">
+        <h3>Premium Finish</h3>
+        <p>Maintains a clean, glossy appearance with professional installation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Why Choose <span>Glossify PPF?</span></h2>
+
+    <p class="subtitle">
+      Professional installation and careful attention to
+      every detail of your vehicle.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>01. Stone Chip Protection</h3>
+        <p>Helps reduce paint damage from small stones and road debris.</p>
+      </div>
+
+      <div class="card">
+        <h3>02. UV Protection</h3>
+        <p>Quality films can help protect paint from UV-related deterioration.</p>
+      </div>
+
+      <div class="card">
+        <h3>03. Self-Healing Technology</h3>
+        <p>Selected PPF films can reduce the appearance of minor surface marks with heat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTALLATION PROCESS -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Our PPF <span>Installation Process</span></h2>
+
+    <p class="subtitle">
+      Every vehicle receives careful preparation and professional application.
+    </p>
+
+    <div class="process">
+      <div class="step">
+        <strong>01</strong>
+        <h3>Inspection</h3>
+        <p>We inspect the vehicle's paint and discuss the coverage required.</p>
+      </div>
+
+      <div class="step">
+        <strong>02</strong>
+        <h3>Surface Preparation</h3>
+        <p>The surface is cleaned and prepared before film application.</p>
+      </div>
+
+      <div class="step">
+        <strong>03</strong>
+        <h3>Film Application</h3>
+        <p>Our technicians carefully apply and align the protective film.</p>
+      </div>
+
+      <div class="step">
+        <strong>04</strong>
+        <h3>Final Inspection</h3>
+        <p>We check the finish, edges and application quality.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section>
+  <div class="container">
+    <h2 class="section-title">PPF vs <span>Ceramic Coating</span></h2>
+
+    <table class="comparison">
+      <tr>
+        <th>Feature</th>
+        <th>PPF</th>
+        <th>Ceramic Coating</th>
+      </tr>
+      <tr>
+        <td>Physical Film Layer</td>
+        <td>Yes</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td>Stone Chip Protection</td>
+        <td>Yes, within film limits</td>
+        <td>Limited</td>
+      </tr>
+      <tr>
+        <td>Gloss Enhancement</td>
+        <td>Yes, depending on film</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>Water Repellency</td>
+        <td>Depends on film</td>
+        <td>Yes</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+
+    <div class="faq">
+      <h3>How long does PPF last?</h3>
+      <p>It depends on the film quality, installation and maintenance. Check the manufacturer's warranty for the selected film.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Does PPF change the car's colour?</h3>
+      <p>Clear PPF is designed to maintain the original paint appearance.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Can PPF be removed?</h3>
+      <p>Yes. Professional removal is recommended to help protect the original paint.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Can I get PPF for my entire car?</h3>
+      <p>Yes. Coverage options can be discussed after inspecting your vehicle.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING CTA -->
+<section id="booking">
+  <div class="container">
+    <div class="cta">
+      <h2>Give Your Car the Glossify Protection</h2>
+
+      <p>
+        Ready to protect your car's paint?
+        Contact our team for PPF packages and a consultation.
+      </p>
+
+      <a href="index.html#booking" class="btn">
+        Book Your Service
+      </a>
+    </div>
+  </div>
+</section>
+
 </body>
 </html>
