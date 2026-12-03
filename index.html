@@ -674,10 +674,13 @@ body.reveal-ready .scroll-reveal.is-visible{opacity:1;transform:translateY(0)}
 <!-- LIMITED TIME OFFER BANNER -->
 <section class="offer-banner">
   <a href="#booking" aria-label="Book your first visit offer">
-    <img
-      src="offer-banner.webp"
-      alt="Glossify Limited Time Offer - 50% OFF First Time Visit"
-    >
+     <picture>
+      <source
+        media="(max-width: 600px)"
+        srcset="offer-banner-mobile.webp"
+      >
+      <img src="offer-banner.webp" alt="Glossify 50% OFF First Visit">
+    </picture>
   </a>
 </section>
 
