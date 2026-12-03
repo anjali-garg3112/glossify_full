@@ -670,11 +670,45 @@ body.reveal-ready .scroll-reveal.is-visible{opacity:1;transform:translateY(0)}
  </div>
 </div>
 
+
+<!-- LIMITED TIME OFFER BANNER -->
+<section class="offer-banner">
+  <a href="#booking" aria-label="Book your first visit offer">
+    <img
+      src="offer-banner.webp"
+      alt="Glossify Limited Time Offer - 50% OFF First Time Visit"
+    >
+  </a>
+</section>
+
+<style>
+.offer-banner {
+  width: 100%;
+  padding: 12px 3%;
+  background: #050505;
+}
+
+.offer-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+  .offer-banner {
+    padding: 8px 3%;
+  }
+  .offer-banner img {
+    border-radius: 8px;
+  }
+}
+</style>
+<!-- END OFFER BANNER -->
+
+
 <section class="hero" id="home" aria-label="Glossify detailing services carousel">
  <div class="hero-slides" aria-hidden="true">
-    <div class="hero-slide active"
-       data-caption="Limited Time Offer - 50% OFF"
-       style="background-image:url('offer-banner.webp')"></div>
   <div class="hero-slide active" data-caption="Premium foam wash" style="background-image:url('hero-scene-1.jpg')"></div>
   <div class="hero-slide" data-caption="Professional paint correction" style="background-image:url('hero-scene-2.jpg')"></div>
   <div class="hero-slide" data-caption="Interior deep cleaning" style="background-image:url('hero-scene-3.jpg')"></div>
